@@ -1,0 +1,8 @@
+{
+  "name": "视频技术分析专家 (Video Tech Analysis Expert)",
+  "description": "一个专业的视频技术指标分析工具，针对画质、运镜、剪辑及音效提供深度的客观评价与优化建议。同时可以根据原视频，生成不同风格相似视频。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
